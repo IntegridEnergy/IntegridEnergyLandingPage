@@ -1,29 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thank You | Integrid Energy</title>
-  <meta name="description" content="Your request has been received by Integrid Energy. Email your electricity bill to complete your free cost analysis." />
-  <link rel="canonical" href="https://integridenergy.com/thank-you.html" />
-  <meta name="robots" content="noindex,follow" />
-  <link rel="icon" href="favicon.png" />
-  <style>
-    :root{--blue:#0047ab;--dark:#06245c;--orange:#ff6b00;--soft:#f4f8ff;--border:#dce7f7;--shadow:0 18px 42px rgba(6,27,70,.11)}*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--soft);color:#10203f;line-height:1.6}.wrap{width:min(720px,92%);margin:8vh auto;text-align:center;background:#fff;border:1px solid var(--border);border-radius:28px;padding:clamp(28px,6vw,54px);box-shadow:var(--shadow)}.check{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;margin:auto;background:var(--blue);color:#fff;font-size:2rem;font-weight:900}h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1;color:var(--dark);margin:20px 0 12px}h2{color:var(--blue)}.steps{display:grid;gap:10px;text-align:left;margin:24px auto;max-width:500px}.steps div{padding:12px 14px;background:var(--soft);border-radius:12px;font-weight:800}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:16px 24px;background:linear-gradient(135deg,var(--orange),#ff8a1f);color:#fff;text-decoration:none;font-weight:900;margin:6px}.secondary{background:var(--blue)}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next Steps for Your Electricity Analysis | Integrid Energy</title>
+  <meta name="description" content="Send your electricity bill and see what happens next after requesting an Integrid Energy analysis.">
+  <link rel="canonical" href="https://integridenergy.com/thank-you">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script defer src="/assets/events.js"></script>
 </head>
 <body>
-  <main class="wrap">
-    <div class="check">✓</div>
-    <h1>Request received.</h1>
-    <p>Thank you for contacting Integrid Energy. Your contact information has been submitted successfully.</p>
-    <h2>One final step: email your electricity bill.</h2>
-    <p>This allows Daniel to prepare your personalized cost analysis.</p>
-    <a class="btn" href="mailto:info@integridenergy.com?subject=Electricity%20Bill%20for%20Cost%20Analysis">Email My Bill Now</a>
-    <div class="steps"><div>✓ We review your current bill and contract details.</div><div>✓ We compare appropriate available options.</div><div>✓ We typically contact you within one business day.</div></div>
-    <a class="btn secondary" href="tel:+19568845953">Call or Text (956) 884-5953</a>
-    <p><a href="/">Return to the Integrid Energy homepage</a></p>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="wrap header">
+      <a class="brand" href="/"><img src="/images/logo.jpg" alt="Integrid Energy home" width="180" height="180"></a>
+      <nav aria-label="Main">
+        <a href="/commercial-electricity">Commercial</a>
+        <a href="/#calculator">Calculator</a>
+        <a class="button" href="/quote" data-event="quote_click">Free analysis</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="band wrap reading">
+
+      <h1>Next step: email your electricity bill</h1>
+      <p>Thanks for requesting a free cost analysis. A recent bill helps us compare the rates, usage and charges for your service.</p>
+      <p><a class="button" href="mailto:info@integridenergy.com?subject=Electricity%20Bill%20for%20Cost%20Analysis" data-event="bill_email_click">Email my bill</a></p>
+      <p>Include the name you used on the request. We typically follow up within one business day.</p>
+      <p><a href="/">Return to Integrid Energy</a></p>
+    </article>
   </main>
-  <script>if(window.gtag){gtag('event','generate_lead',{method:'website_form'});}if(window.fbq){fbq('track','Lead');}if(window.ttq){ttq.track('SubmitForm');}</script>
+  <footer>
+    <div class="wrap grid">
+      <div>
+        <p><strong>Integrid Energy LLC</strong><br>Serving the Rio Grande Valley and eligible Texas markets</p>
+        <p><a href="tel:+19568845953" data-event="phone_click">(956) 884-5953</a><br>
+        <a href="mailto:info@integridenergy.com" data-event="email_click">info@integridenergy.com</a></p>
+      </div>
+      <ul>
+        <li><a href="/about">About Daniel Montes</a> · <a href="/contact">Contact</a></li>
+        <li><a href="/electricity-bill-guide">Electricity bill guide</a> · <a href="/contractor-referral-program">Referrals</a></li>
+        <li><a href="/privacy-policy">Privacy policy</a> · <a href="/terms-of-service">Terms of service</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>

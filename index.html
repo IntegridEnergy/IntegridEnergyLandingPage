@@ -1,455 +1,201 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Commercial &amp; Residential Electricity Broker in Texas | Integrid Energy</title>
-  <meta name="description" content="Integrid Energy helps Texas businesses and homeowners compare electricity options with transparent pricing, free cost analysis, and long-term planning." />
-  <link rel="canonical" href="https://integridenergy.com/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Integrid Energy" />
-  <meta property="og:title" content="Commercial &amp; Residential Electricity Broker in Texas | Integrid Energy" />
-  <meta property="og:description" content="Integrid Energy helps Texas businesses and homeowners compare electricity options with transparent pricing, free cost analysis, and long-term planning." />
-  <meta property="og:url" content="https://integridenergy.com/" />
-  <meta property="og:image" content="https://integridenergy.com/social-preview.png" />
-  <meta property="og:image:alt" content="Integrid Energy — Power Through Integrity" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Commercial &amp; Residential Electricity Broker in Texas | Integrid Energy" />
-  <meta name="twitter:description" content="Integrid Energy helps Texas businesses and homeowners compare electricity options with transparent pricing, free cost analysis, and long-term planning." />
-  <meta name="twitter:image" content="https://integridenergy.com/social-preview.png" />
-  
-  
-  <link rel="icon" href="favicon.png" />
-  <style>
-    :root{
-      --blue:#0047AB;
-      --blue-dark:#06245c;
-      --orange:#ff6b00;
-      --orange-light:#ff8a1f;
-      --soft:#f4f8ff;
-      --text:#10203f;
-      --muted:#5d6b84;
-      --border:#dce7f7;
-      --card:#fff;
-      --shadow:0 18px 42px rgba(6,27,70,.11);
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--soft);color:var(--text);line-height:1.6;padding-bottom:0}
-    a{text-decoration:none;color:inherit}
-    img{max-width:100%;display:block}
-    .container{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
-    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:900;color:var(--blue)}
-    .brand img{height:68px;width:auto;object-fit:contain}
-    .nav-links{display:flex;align-items:center;gap:20px;font-weight:800}
-    .nav-links a{color:var(--text)}
-    .nav-links a:hover{color:var(--orange)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border-radius:999px;font-weight:900;border:0;cursor:pointer}
-    .btn-orange{background:linear-gradient(135deg,var(--orange),var(--orange-light));color:#fff}
-    .btn-blue{background:var(--blue);color:#fff}
-    .mobile-menu-btn{display:none;width:48px;height:48px;border:0;border-radius:14px;background:var(--blue);color:white;flex-direction:column;align-items:center;justify-content:center;gap:5px}
-    .mobile-menu-btn span{width:24px;height:2px;background:#fff;border-radius:99px}
-    .mobile-menu{display:none;position:fixed;top:82px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);box-shadow:var(--shadow);z-index:999;padding:14px}
-    .mobile-menu a{display:block;padding:15px;border:1px solid var(--border);border-radius:14px;margin-bottom:9px;font-weight:900;color:var(--text);background:#fff}
-    .mobile-menu a.primary{background:var(--orange);color:#fff;border-color:transparent}
-    body.menu-open .mobile-menu{display:block}
-
-    .hero{padding:70px 0 54px;background:radial-gradient(circle at 15% 20%,rgba(255,107,0,.14),transparent 28%),linear-gradient(135deg,#fff,#eef5ff)}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
-    .eyebrow{font-weight:900;color:var(--orange);text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px}
-    h1{font-size:clamp(3rem,7vw,5.7rem);line-height:.92;letter-spacing:-.06em;margin:0 0 18px;color:var(--blue-dark)}
-    h1 span{color:var(--orange)}
-    .hero p{font-size:1.18rem;max-width:680px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-    .rate-card{background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:#fff;border-radius:30px;padding:36px;box-shadow:var(--shadow)}
-    .rate-card .rate{font-size:clamp(5rem,10vw,7rem);font-weight:900;line-height:.9;color:#ffb066;letter-spacing:-.07em}
-    .rate-card h2{font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.05;margin:12px 0}
-    .rate-card ul{padding-left:20px;font-weight:800;display:grid;gap:9px}
-    .disclaimer{font-size:.86rem;color:rgba(255,255,255,.78);font-weight:700}
-
-    .trust-bar{padding:18px 0;background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
-    .trust-grid div{background:rgba(0,71,171,.06);border:1px solid var(--border);border-radius:14px;padding:12px;font-weight:900;color:var(--blue)}
-
-    section{padding:64px 0}
-    .section-title{font-size:clamp(2.1rem,4.5vw,3.3rem);line-height:1.05;letter-spacing:-.04em;color:var(--blue);margin:0 0 16px}
-    .calculator{background:#fff}
-    .calc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
-    .calc-panel,.result-panel{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:26px;box-shadow:var(--shadow)}
-    .calc-fields{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    label{font-weight:900;color:var(--blue);display:block;margin-bottom:8px}
-    input,select,textarea{width:100%;border:1px solid var(--border);border-radius:14px;padding:15px;font-size:1rem}
-    .result-panel{background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:#fff}
-    .result-number{font-size:clamp(3.6rem,8vw,5.2rem);font-weight:900;line-height:1;color:#fff}
-    .result-panel p{color:rgba(255,255,255,.9)}
-
-    .why{background:var(--soft)}
-    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{background:#fff;border:1px solid var(--border);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
-    .card h3{color:var(--blue);margin:0 0 10px;font-size:1.2rem}
-
-    .stories{background:#fff}
-    .stories-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-    .story img{width:100%;aspect-ratio:16/10;object-fit:cover}
-    .story{overflow:hidden;padding:0}
-    .story-content{padding:22px}
-    .savings{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
-    .savings div{background:rgba(0,71,171,.06);border-radius:14px;padding:13px}
-    .savings strong{display:block;color:var(--orange);font-size:1.6rem}
-
-    .owner{background:#fff}
-    .owner-card{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:30px;padding:34px;box-shadow:var(--shadow)}
-    .owner-card img{border-radius:24px;aspect-ratio:1/1;object-fit:cover;box-shadow:0 16px 34px rgba(6,27,70,.16)}
-    .owner-title{color:var(--orange);font-weight:900}
-
-    .steps{background:#fff}
-    .residential{background:#eef5ff}
-    .res-box{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
-    .pills{display:flex;gap:10px;flex-wrap:wrap;padding:0;margin:16px 0 0;list-style:none}
-    .pills li{background:rgba(0,71,171,.07);border:1px solid var(--border);border-radius:999px;padding:8px 12px;font-weight:900}
-
-    .quote{background:#fff}
-    .quote-box{display:grid;grid-template-columns:.85fr 1.15fr;gap:26px;align-items:start}
-    .quote-info{background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:#fff;border-radius:24px;padding:28px;box-shadow:var(--shadow)}
-    .quote-info h2{color:#fff}
-    .quote-info ul{display:grid;gap:12px;padding-left:20px;font-weight:900}
-    .form-card{background:#fff;border:1px solid var(--border);border-radius:24px;padding:26px;box-shadow:var(--shadow)}
-    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .form-grid .full{grid-column:1/-1}
-    textarea{min-height:120px}
-    .form-note{color:var(--muted);font-size:.92rem}
-    .expectations{display:grid;gap:8px;margin-bottom:16px}
-    .expectations div{background:rgba(0,71,171,.06);border:1px solid var(--border);border-radius:12px;padding:10px 12px;font-weight:900;color:var(--blue)}
-
-    .service-areas{text-align:center;background:rgba(0,71,171,.06)}
-    .final-cta{background:linear-gradient(135deg,var(--orange),var(--orange-light));color:#fff;padding:34px 0}
-    .final-cta .container{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
-    .final-cta h2{color:#fff;margin:0}
-
-    footer{background:var(--blue-dark);color:#fff;padding:38px 0}
-    .footer-grid{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
-    .socials{display:flex;gap:10px}
-    .socials a{width:40px;height:40px;border-radius:999px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-weight:900}
-    .legal{background:#041737;color:rgba(255,255,255,.84);padding:18px 0}
-    .legal .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-    .legal a{margin-left:14px;color:#fff;font-weight:800}
-
-    .mobile-sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:var(--blue-dark);padding:10px;box-shadow:0 -8px 24px rgba(0,0,0,.18)}
-    .mobile-sticky-cta-inner{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-    .mobile-sticky-cta a{text-align:center;border-radius:12px;padding:13px 8px;font-weight:900;color:#fff}
-    .mobile-call{background:var(--blue)}
-    .mobile-bill{background:var(--orange)}
-    .mobile-email{background:#37435f}
-
-    @media(max-width:920px){
-      body{padding-bottom:84px}
-      .brand img{height:56px}
-      .nav-links{display:none}
-      .mobile-menu-btn{display:flex}
-      .hero{padding:42px 0 34px}
-      .hero-grid,.calc-wrap,.owner-card,.quote-box,.res-box,.final-cta .container,.footer-grid{grid-template-columns:1fr}
-      .trust-grid,.grid-3,.stories-grid{grid-template-columns:1fr}
-      .calc-fields,.form-grid{grid-template-columns:1fr}
-      .stories-grid{gap:18px}
-      .mobile-sticky-cta{display:block}
-      .btn{width:100%}
-      section{padding:44px 0}
-      .rate-card,.owner-card,.quote-info,.form-card{padding:22px;border-radius:22px}
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rio Grande Valley Commercial Electricity Broker | Integrid Energy</title>
+  <meta name="description" content="Compare commercial electricity contracts in the Rio Grande Valley with Integrid Energy. Get a free bill analysis for your business.">
+  <link rel="canonical" href="https://integridenergy.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Integrid Energy">
+  <meta property="og:title" content="Rio Grande Valley Commercial Electricity Broker | Integrid Energy">
+  <meta property="og:description" content="Compare commercial electricity contracts in the Rio Grande Valley with Integrid Energy. Get a free bill analysis for your business.">
+  <meta property="og:url" content="https://integridenergy.com/">
+  <meta property="og:image" content="https://integridenergy.com/social-preview.png">
+  <meta property="og:image:alt" content="Integrid Energy">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/site.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://integridenergy.com/#organization",
-        "name": "Integrid Energy LLC",
-        "url": "https://integridenergy.com/",
-        "logo": "https://integridenergy.com/images/logo.jpg",
-        "email": "info@integridenergy.com",
-        "telephone": "+1-956-884-5953",
-        "sameAs": [
-          "https://www.facebook.com/IntegridEnergyLLC/",
-          "https://www.instagram.com/integridenergyllc/",
-          "https://www.tiktok.com/@integridenergy"
-        ]
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": "https://integridenergy.com/#localbusiness",
-        "name": "Integrid Energy",
-        "url": "https://integridenergy.com/",
-        "image": "https://integridenergy.com/social-preview.png",
-        "logo": "https://integridenergy.com/images/logo.jpg",
-        "email": "info@integridenergy.com",
-        "telephone": "+1-956-884-5953",
-        "priceRange": "Free cost analysis",
-        "areaServed": [
-          {"@type": "State", "name": "Texas"},
-          {"@type": "Place", "name": "Rio Grande Valley"},
-          {"@type": "City", "name": "McAllen"},
-          {"@type": "City", "name": "Edinburg"},
-          {"@type": "City", "name": "Mission"},
-          {"@type": "City", "name": "Pharr"},
-          {"@type": "City", "name": "Weslaco"},
-          {"@type": "City", "name": "Harlingen"},
-          {"@type": "City", "name": "Brownsville"}
-        ],
-        "parentOrganization": {"@id": "https://integridenergy.com/#organization"}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://integridenergy.com/#organization",
+      "name": "Integrid Energy",
+      "legalName": "Integrid Energy LLC",
+      "url": "https://integridenergy.com/",
+      "logo": "https://integridenergy.com/images/logo.jpg",
+      "telephone": "+1-956-884-5953",
+      "email": "info@integridenergy.com",
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "Texas"
+        },
+        {
+          "@type": "Place",
+          "name": "Rio Grande Valley"
+        },
+        {
+          "@type": "City",
+          "name": "McAllen"
+        },
+        {
+          "@type": "City",
+          "name": "Edinburg"
+        },
+        {
+          "@type": "City",
+          "name": "Mission"
+        },
+        {
+          "@type": "City",
+          "name": "Pharr"
+        },
+        {
+          "@type": "City",
+          "name": "Weslaco"
+        },
+        {
+          "@type": "City",
+          "name": "Harlingen"
+        },
+        {
+          "@type": "City",
+          "name": "Brownsville"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/IntegridEnergyLLC/",
+        "https://www.instagram.com/integridenergyllc/",
+        "https://www.tiktok.com/@integridenergy"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://integridenergy.com/",
+      "name": "Integrid Energy",
+      "publisher": {
+        "@id": "https://integridenergy.com/#organization"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
+  <script defer src="/assets/events.js"></script>
+  <script defer src="/assets/calculator.js"></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to main content</a>
   <header>
-    <div class="container nav">
-      <a class="brand" href="index.html">
-        <img src="images/logo.jpg" alt="Integrid Energy logo" />
-      </a>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="commercial-electricity.html">Commercial</a>
-        <a href="residential-electricity.html">Residential</a>
-        <a href="contractor-referral-program.html">Referrals</a>
-        <a href="#calculator">Savings Calculator</a>
-        <a href="/quote.html">Free Cost Analysis</a>
+    <div class="wrap header">
+      <a class="brand" href="/"><img src="/images/logo.jpg" alt="Integrid Energy home" width="180" height="180"></a>
+      <nav aria-label="Main">
+        <a href="/commercial-electricity">Commercial</a>
+        <a href="/#calculator">Calculator</a>
+        <a class="button" href="/quote" data-event="quote_click">Free analysis</a>
       </nav>
-      <button class="mobile-menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
-    <nav class="mobile-menu">
-      <a class="primary" href="/quote.html">Start Free Analysis</a>
-      <a href="commercial-electricity.html">Commercial</a>
-      <a href="residential-electricity.html">Residential</a>
-      <a href="contractor-referral-program.html">Referrals</a>
-      <a href="#calculator">Savings Calculator</a>
-      <a href="/quote.html">Free Cost Analysis</a>
-    </nav>
   </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
+  <main id="main" tabindex="-1">
+    <section class="hero band">
+      <div class="wrap grid">
         <div>
-          <p class="eyebrow">Texas Commercial Electricity Broker</p>
-          <h1>Commercial electricity rates starting in the <span>7¢ range.</span></h1>
-          <p>1 month to 5 year agreements • Future rate protection • Free cost analysis.</p>
-          <div class="actions">
-            <a class="btn btn-orange" href="/quote.html">Get Free Cost Analysis</a>
-            <a class="btn btn-blue" href="#calculator">Calculate Savings</a>
-          </div>
+          <p class="kicker">Rio Grande Valley electricity broker</p>
+          <h1>Compare electricity rates for your business.</h1>
+          <p class="lead">Get a free bill and contract review for your Rio Grande Valley business. Compare renewal, new meter and future-start options with local, bilingual support.</p>
+          <div class="actions"><a class="button" href="/quote?service=commercial" data-event="quote_click">Request a free analysis</a> <a class="button secondary" href="#calculator">Estimate savings</a></div>
         </div>
-        <div class="rate-card">
-          <p class="eyebrow">Transparent Pricing</p>
-          <div class="rate">7¢</div>
-          <h2>Commercial pricing starts in the 7¢ range.</h2>
-          <p>Higher-usage businesses may qualify for even lower pricing depending on usage, term, and market conditions.</p>
-          <ul>
-            <li>1 month to 5 year commercial agreements</li>
-            <li>Lock future rates up to 5 years ahead</li>
-            <li>No unnecessary contract breaking</li>
-            <li>Business owners may qualify for home savings too</li>
-          </ul>
-          <p class="disclaimer">Rates are subject to usage, term length, service area, utility territory, market conditions, and supplier approval.</p>
+        <div class="card highlight">
+          <h2>Commercial rates starting in the <span class="rate">7¢</span> range</h2>
+          <p>Compare agreements from 1 month to 5 years. Qualified businesses may be able to lock in rates up to 5 years ahead.</p>
+          <p>Pricing per kWh depends on usage, term, utility territory, market conditions and supplier approval. Ask which delivery charges and fees apply.</p>
+          <a href="/commercial-electricity">Explore commercial electricity</a>
         </div>
       </div>
     </section>
-
-    <section class="trust-bar">
-      <div class="container trust-grid">
-        <div>Texas-Based</div>
-        <div>Bilingual Support</div>
-        <div>Commercial & Residential</div>
-        <div>Free Cost Analysis</div>
-      </div>
-    </section>
-
-    <section class="calculator" id="calculator">
-      <div class="container">
-        <p class="eyebrow">Commercial Savings Tool</p>
-        <h2 class="section-title">Estimate your commercial electricity savings.</h2>
-        <p>Enter usage and rate details for a quick estimate. Send your bill for a full comparison.</p>
-        <div class="calc-wrap">
-          <div class="calc-panel">
-            <div class="calc-fields">
-              <div><label for="usage">Monthly Usage</label><input id="usage" type="number" value="25000"></div>
-              <div><label for="currentRate">Current Rate</label><input id="currentRate" type="number" value="10.5" step=".1"></div>
-              <div><label for="newRate">Estimated New Rate</label><input id="newRate" type="number" value="7.9" step=".1"></div>
+    <section class="band tint" id="calculator">
+      <div class="wrap reading">
+        <h2>Commercial electricity savings calculator</h2>
+        <p>Replace the example values with your own. Compare rates that include the same charges.</p>
+        <div class="card">
+          <form id="savings-calculator">
+            <div class="fields">
+              <div class="full"><label for="usage">Monthly usage (kWh)</label><input id="usage" name="usage" type="number" inputmode="decimal" required min="0.01" max="1000000000" step="any" value="25000"></div>
+              <div><label for="current-rate">Current rate (¢/kWh)</label><input id="current-rate" name="current_rate" type="number" inputmode="decimal" required min="0" max="1000" step="any" value="10.5"></div>
+              <div><label for="proposed-rate">Proposed rate (¢/kWh)</label><input id="proposed-rate" name="proposed_rate" type="number" inputmode="decimal" required min="0" max="1000" step="any" value="7.9"></div>
             </div>
-          </div>
-          <div class="result-panel">
-            <p>Estimated Monthly Savings</p>
-            <div class="result-number" id="monthlySavings">$650</div>
-            <p><strong>Estimated Annual Savings: <span id="annualSavings">$7,800</span></strong></p>
-            <p>Estimate only. Final rates depend on usage, term, market conditions, meter type, and service area.</p>
-            <a class="btn btn-orange" href="/quote.html">Request Full Analysis</a>
-          </div>
+          </form>
+          <p class="output" role="status"><strong id="savings-result">$650.00 monthly / $7,800.00 annually in estimated savings.</strong></p>
+          <noscript><p>Enable JavaScript to update the example, or multiply monthly kWh by the difference in cents per kWh and divide by 100.</p></noscript>
+          <p class="note">The annual estimate assumes the same usage each month. Include fixed fees, demand charges and any termination fee in a full bill comparison.</p>
+          <a class="button secondary" href="/quote?service=commercial" data-event="quote_click">Request a bill comparison</a>
         </div>
       </div>
     </section>
-
-    <section class="why" id="why">
-      <div class="container">
-        <p class="eyebrow">Why Integrid Energy</p>
-        <h2 class="section-title">Clear electricity guidance without the pressure.</h2>
-        <div class="grid-3">
-          <article class="card"><h3>Rates in the 7¢ range</h3><p>Commercial pricing starts in the 7¢ range, with lower pricing possible depending on usage and market conditions.</p></article>
-          <article class="card"><h3>Future rate protection</h3><p>Qualified businesses can lock rates up to 5 years in advance to help protect against energy price increases.</p></article>
-          <article class="card"><h3>1 month to 5 years</h3><p>Flexible commercial terms allow businesses to choose short-term flexibility or long-term stability.</p></article>
-          <article class="card"><h3>No unnecessary contract breaking</h3><p>We only recommend breaking contracts when savings clearly outweigh early termination fees.</p></article>
-          <article class="card"><h3>Business + home savings</h3><p>Qualified business owners may be able to add their home to competitive commercial pricing.</p></article>
-          <article class="card"><h3>Local support</h3><p>Personal support for Texas businesses, homeowners, contractors, and property managers.</p></article>
-        </div>
+    <section class="band wrap" id="success-stories">
+      <h2>Customer success stories</h2>
+      <div class="grid">
+          <article class="card story">
+            <img src="/images/childrens-therapy-world.jpg" srcset="/images/childrens-therapy-world-400.jpg 400w, /images/childrens-therapy-world.jpg 760w" sizes="(max-width: 42rem) calc(100vw - 2rem), 34rem" width="760" height="760" loading="lazy" decoding="async" alt="">
+            <div class="copy"><h3>Children's Therapy World</h3><p>Reduced electricity costs from a potential 12.9¢ contract down to 7.9¢.</p><p><strong>$300 monthly · $3,600 annually</strong></p></div>
+          </article>
+          <article class="card story">
+            <img src="/images/new-horizons.jpg" srcset="/images/new-horizons-400.jpg 400w, /images/new-horizons.jpg 760w" sizes="(max-width: 42rem) calc(100vw - 2rem), 34rem" width="760" height="760" loading="lazy" decoding="async" alt="">
+            <div class="copy"><h3>New Horizons Family Dentistry</h3><p>Locked in a 7.9¢ commercial electricity rate across multiple locations.</p><p><strong>$950 monthly · $11,400 annually</strong></p></div>
+          </article>
+          <article class="card story">
+            <img src="/images/spineworks.jpg" srcset="/images/spineworks-400.jpg 400w, /images/spineworks.jpg 760w" sizes="(max-width: 42rem) calc(100vw - 2rem), 34rem" width="760" height="760" loading="lazy" decoding="async" alt="">
+            <div class="copy"><h3>Spineworks Chiropractic</h3><p>Secured a long-term fixed electricity rate before future market increases.</p><p><strong>$280 monthly · $3,360 annually</strong></p></div>
+          </article>
+          <article class="card story">
+            <img src="/images/tnt-automotive.jpg" srcset="/images/tnt-automotive-400.jpg 400w, /images/tnt-automotive.jpg 760w" sizes="(max-width: 42rem) calc(100vw - 2rem), 34rem" width="760" height="760" loading="lazy" decoding="async" alt="">
+            <div class="copy"><h3>TNT Automotive Specialist</h3><p>Reduced electricity costs by more than 50% while improving account setup support.</p><p><strong>$380 monthly · $4,560 annually</strong></p></div>
+          </article>
       </div>
+      <p class="output note">Past results vary by usage, contract terms and market conditions.</p>
     </section>
-
-    <section class="stories" id="success-stories">
-      <div class="container">
-        <p class="eyebrow">Real Texas Businesses</p>
-        <h2 class="section-title">Success Stories</h2>
-        <div class="stories-grid">
-          <article class="card story"><img src="images/childrens-therapy-world.jpg" alt="Children's Therapy World"><div class="story-content"><h3>Children's Therapy World</h3><p>Reduced electricity costs from a potential 12.9¢ contract down to 7.9¢.</p><div class="savings"><div>Monthly Savings<strong>$300</strong></div><div>Yearly Savings<strong>$3,600</strong></div></div></div></article>
-          <article class="card story"><img src="images/new-horizons.jpg" alt="New Horizons Family Dentistry"><div class="story-content"><h3>New Horizons Family Dentistry</h3><p>Locked in a 7.9¢ commercial electricity rate across multiple locations.</p><div class="savings"><div>Monthly Savings<strong>$950</strong></div><div>Yearly Savings<strong>$11,400</strong></div></div></div></article>
-          <article class="card story"><img src="images/spineworks.jpg" alt="Spineworks Chiropractic"><div class="story-content"><h3>Spineworks Chiropractic</h3><p>Secured a long-term fixed electricity rate before future market increases.</p><div class="savings"><div>Monthly Savings<strong>$280</strong></div><div>Yearly Savings<strong>$3,360</strong></div></div></div></article>
-          <article class="card story"><img src="images/tnt-automotive.jpg" alt="TNT Automotive Specialist"><div class="story-content"><h3>TNT Automotive Specialist</h3><p>Reduced electricity costs by more than 50% while improving account setup support.</p><div class="savings"><div>Monthly Savings<strong>$380</strong></div><div>Yearly Savings<strong>$4,560</strong></div></div></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="owner">
-      <div class="container owner-card">
-        <img src="images/daniel-montes-headshot.jpg" alt="Daniel Montes, Owner of Integrid Energy">
+    <section class="owner band" id="service-areas">
+      <div class="wrap grid">
+        <img src="/images/daniel-montes-headshot.jpg" srcset="/images/daniel-montes-headshot-400.jpg 400w, /images/daniel-montes-headshot.jpg 760w" sizes="(max-width: 42rem) calc(100vw - 2rem), 34rem" width="760" height="760" loading="lazy" decoding="async" alt="Daniel Montes, founder of Integrid Energy">
         <div>
-          <p class="eyebrow">Meet the Owner</p>
-          <h2 class="section-title">Meet Daniel Montes</h2>
-          <p class="owner-title">Owner, Integrid Energy</p>
-          <p>Born and raised in the Rio Grande Valley, I started Integrid Energy to help local businesses and homeowners lower their electricity costs and keep more money in their pockets. I've seen firsthand how rising expenses can impact our community, and my mission is to provide honest, straightforward energy solutions that help the Valley continue to grow.</p>
-          <p>If I can help you save money, I'll show you how. If I can't, I'll tell you that too. That's the level of transparency and integrity I believe every customer deserves.</p>
-          <p><strong>Power Through Integrity.</strong></p>
-          <div class="actions"><a class="btn btn-orange" href="/quote.html">Start Your Free Analysis</a><a class="btn btn-blue" href="tel:+19568845953">Call or Text Daniel</a></div>
+          <h2>Work with a Rio Grande Valley broker</h2>
+          <p>Daniel Montes grew up in the Valley and founded Integrid Energy to help local businesses understand their electricity options.</p>
+          <ul class="city-links">
+  <li><a href="/commercial-electricity-mcallen">McAllen</a></li>
+  <li><a href="/commercial-electricity-edinburg">Edinburg</a></li>
+  <li><a href="/commercial-electricity-mission">Mission</a></li>
+  <li><a href="/commercial-electricity-pharr">Pharr</a></li>
+  <li><a href="/commercial-electricity-weslaco">Weslaco</a></li>
+  <li><a href="/commercial-electricity-harlingen">Harlingen</a></li>
+  <li><a href="/commercial-electricity-brownsville">Brownsville</a></li>
+</ul>
         </div>
       </div>
     </section>
-
-    <section class="steps">
-      <div class="container">
-        <p class="eyebrow">Simple Process</p>
-        <h2 class="section-title">What happens next?</h2>
-        <div class="grid-3">
-          <article class="card"><h3>1. Start Your Analysis</h3><p>Share your contact and electricity service details.</p></article>
-          <article class="card"><h3>2. Receive Your Analysis</h3><p>We compare your current pricing against available options.</p></article>
-          <article class="card"><h3>3. Choose What Works Best</h3><p>No pressure. We only recommend switching when the savings make sense.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="residential" id="residential">
-      <div class="container res-box">
-        <div>
-          <p class="eyebrow">Residential Electricity</p>
-          <h2 class="section-title">Competitive residential rates.</h2>
-          <p>Many homeowners qualify for 15¢ or better all-in pricing with energy and TDU included. No credit check, no deposit, and 1–3 year agreements available.</p>
-          <p class="form-note">Residential pricing availability may vary by service area, market conditions, and supplier approval.</p>
-          <ul class="pills"><li>15¢ or better</li><li>Energy + TDU included</li><li>No credit check</li><li>No deposit</li><li>$50 referral reward</li></ul>
-        </div>
-        <a class="btn btn-orange" href="/quote.html">Get Residential Analysis</a>
-      </div>
-    </section>
-
-    <section class="quote" id="quote">
-      <div class="container quote-box">
-        <div class="quote-info">
-          <p class="eyebrow">Free Cost Analysis</p>
-          <h2 class="section-title">Start your electricity cost analysis.</h2>
-          <p>Send us your details and we will follow up with commercial or residential electricity options for your service address.</p>
-          <ul>
-            <li>Commercial electricity</li>
-            <li>Residential plans</li>
-            <li>New meters</li>
-            <li>Contract renewals</li>
-            <li>Future rate protection</li>
-            <li>Business + home savings eligibility</li>
-          </ul>
-        </div>
-        <form class="form-card" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="0afdd778-e679-467d-93ad-5be719ac09d1">
-          <input type="hidden" name="subject" value="New Integrid Energy website request">
-          <input type="hidden" name="redirect" value="https://integridenergy.com/thank-you.html">
-          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-          <div class="expectations">
-            <div>Typical response within 1 business day</div>
-            <div>No obligation</div>
-            <div>Free electricity cost analysis</div>
-          </div>
-          <div class="form-grid">
-            <div><label for="name">Full Name</label><input id="name" name="name" placeholder="John Smith" required></div>
-            <div><label for="phone">Phone</label><input id="phone" name="phone" placeholder="(956) 884-5953" required></div>
-            <div><label for="email">Email</label><input id="email" name="email" type="email" placeholder="name@email.com" required></div>
-            <div><label for="service">Service Type</label><select id="service" name="service_type"><option>Select one</option><option>Commercial Electricity</option><option>Residential Electricity</option><option>New Business or New Meter</option><option>Contract Renewal</option><option>Contractor Referral</option></select></div>
-            <div class="full"><label for="address">Service Address</label><input id="address" name="service_address" placeholder="Business or home address"></div>
-            <div><label for="usageForm">Estimated Monthly Usage</label><input id="usageForm" name="estimated_usage" placeholder="Example: 2,000 kWh or 25,000 kWh"></div>
-            <div><label for="provider">Current Provider</label><input id="provider" name="current_provider" placeholder="Optional"></div>
-            <div class="full"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us what you need help with."></textarea></div>
-            <div class="full"><p class="form-note">By submitting, you agree to be contacted by Integrid Energy about this request. See our <a href="/privacy-policy.html"><u>Privacy Policy</u></a>.</p></div>
-            <div class="full"><button class="btn btn-orange" type="submit">Start My Free Analysis</button></div>
-          </div>
-        </form>
-      </div>
-    </section>
-
-    <section class="service-areas">
-      <div class="container">
-        <p class="eyebrow">Service Areas</p>
-        <h2 class="section-title">Serving the Rio Grande Valley and Texas</h2>
-        <p><strong>McAllen • Edinburg • Mission • Pharr • Weslaco • Harlingen • Brownsville • Rio Grande Valley • Texas</strong></p>
-      </div>
-    </section>
-
-    <section class="final-cta">
-      <div class="container">
-        <div><h2>Ready for a free electricity comparison?</h2><p>Start your analysis today. No obligation and no pressure.</p></div>
-        <a class="btn" style="background:white;color:var(--blue)" href="/quote.html">Start Free Analysis</a>
+    <section class="band tint" id="quote">
+      <div class="wrap reading">
+        <h2>Start with a free electricity cost analysis</h2>
+        <p>Tell us your service type and ZIP code. We’ll follow up to review your bill and the options available for your address.</p>
+        <a class="button" href="/quote" data-event="quote_click">Request a free analysis</a>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="container footer-grid">
-      <div><h3>Integrid Energy</h3><p>Power Through Integrity. Proudly serving the Rio Grande Valley and Texas.</p></div>
-      <div class="socials"><a href="https://www.facebook.com/IntegridEnergyLLC/" target="_blank" rel="noopener">f</a><a href="https://www.instagram.com/integridenergyllc/" target="_blank" rel="noopener">IG</a><a href="https://www.tiktok.com/@integridenergy" target="_blank" rel="noopener">♪</a></div>
+    <div class="wrap grid">
+      <div>
+        <p><strong>Integrid Energy LLC</strong><br>Serving the Rio Grande Valley and eligible Texas markets</p>
+        <p><a href="tel:+19568845953" data-event="phone_click">(956) 884-5953</a><br>
+        <a href="mailto:info@integridenergy.com" data-event="email_click">info@integridenergy.com</a></p>
+      </div>
+      <ul>
+        <li><a href="/about">About Daniel Montes</a> · <a href="/contact">Contact</a></li>
+        <li><a href="/electricity-bill-guide">Electricity bill guide</a> · <a href="/contractor-referral-program">Referrals</a></li>
+        <li><a href="/privacy-policy">Privacy policy</a> · <a href="/terms-of-service">Terms of service</a></li>
+      </ul>
     </div>
   </footer>
-  <section class="legal"><div class="container"><div>© 2026 Integrid Energy LLC. All rights reserved.</div><div><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="contact.html">Contact</a></div></div></section>
-
-  <div class="mobile-sticky-cta">
-    <div class="mobile-sticky-cta-inner">
-      <a class="mobile-call" href="tel:+19568845953">Call</a>
-      <a class="mobile-bill" href="/quote.html">Free Analysis</a>
-      <a class="mobile-email" href="mailto:info@integridenergy.com">Email</a>
-    </div>
-  </div>
-
-  <script>
-    const menuBtn = document.querySelector('.mobile-menu-btn');
-    if(menuBtn){ menuBtn.addEventListener('click', () => document.body.classList.toggle('menu-open')); }
-    document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => document.body.classList.remove('menu-open')));
-    function updateSavings(){
-      const usage = Number(document.getElementById('usage')?.value || 0);
-      const current = Number(document.getElementById('currentRate')?.value || 0);
-      const next = Number(document.getElementById('newRate')?.value || 0);
-      const monthly = Math.max(0, usage * (current - next) / 100);
-      const annual = monthly * 12;
-      const money = n => n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
-      const monthlyEl = document.getElementById('monthlySavings');
-      const annualEl = document.getElementById('annualSavings');
-      if(monthlyEl) monthlyEl.textContent = money(monthly);
-      if(annualEl) annualEl.textContent = money(annual);
-    }
-    ['usage','currentRate','newRate'].forEach(id => document.getElementById(id)?.addEventListener('input', updateSavings));
-    updateSavings();
-  </script>
 </body>
 </html>

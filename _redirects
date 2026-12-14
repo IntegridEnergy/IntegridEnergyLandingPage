@@ -1,0 +1,6 @@
+/commercial /commercial-electricity 301
+/residential /commercial-electricity 301
+/residential-electricity /commercial-electricity 301
+/residential-electricity.html /commercial-electricity 301
+/referrals /contractor-referral-program 301
+/calculator /#calculator 301
