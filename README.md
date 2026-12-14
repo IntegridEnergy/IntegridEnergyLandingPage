@@ -14,7 +14,7 @@ For a local route and deployment preview, use Cloudflare Pages tooling to serve 
 
 ## V3 validation
 
-The baseline was `f7263ba`. Lighthouse 13.8.0 and Headless Chrome 159 measured the homepage using the mobile and desktop presets against separate local servers. Values are medians of three runs per build and profile. The local server mimicked Cloudflare Pages routing and served uncompressed responses. These are lab measurements. Production timings depend on Cloudflare and the visitor’s device and network.
+The baseline was `f7263ba`. The results below apply to `31918e4`, before the homepage calculator moved into the hero. Lighthouse 13.8.0 and Headless Chrome 159 measured the homepage using the mobile and desktop presets against separate local servers. Values are medians of three runs per build and profile. The local server mimicked Cloudflare Pages routing and served uncompressed responses. These are lab measurements. Production timings depend on Cloudflare and the visitor’s device and network.
 
 | Metric | Mobile before → after | Desktop before → after |
 | --- | ---: | ---: |
