@@ -21,7 +21,8 @@ a:hover { text-decoration-thickness: .14em; }
 header { border-bottom: 1px solid var(--border); background: white; }
 .header, nav, .actions, .city-links { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.3rem; }
 .header { justify-content: space-between; padding-block: .4rem; }
-.brand img { width: 64px; }
+.brand img { width: 192px; }
+.about-logo { width: 12rem; }
 nav a, .button { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 nav a { color: var(--navy); }
 nav a[aria-current="page"] { text-decoration-thickness: .17em; }
@@ -82,7 +83,7 @@ footer :focus-visible { outline-color: #ffb883; }
 }
 @media (max-width: 29rem) {
   .fields { grid-template-columns: 1fr; }
-  .brand img { width: 52px; }
+  .brand img { width: 165px; }
 }
 
 .hero {
