@@ -17,6 +17,7 @@
   <link rel="icon" href="/favicon.png">
   <link rel="stylesheet" href="/assets/site.css">
   <script defer src="/assets/events.js"></script>
+  <script defer src="/assets/calculator.js"></script>
   <script defer src="/assets/quote.js"></script>
 </head>
 <body>
@@ -44,20 +45,31 @@
         <input hidden type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
         <p>All fields are required unless marked optional.</p>
         <div class="fields">
-          <div><label for="service">Service type</label>
+          <div><label for="service">What do you need?</label>
             <select id="service" name="service_type" required>
               <option value="">Choose one</option>
-              <option data-service="commercial">Commercial electricity</option>
+              <option data-service="commercial">Commercial bill review</option>
               <option>Contract renewal</option>
               <option>New meter or location</option>
               <option data-service="referral">Contractor referral</option>
             </select>
           </div>
           <div><label for="zip">Service ZIP code</label><input id="zip" name="service_zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required></div>
+          <div class="full" id="renewal-field"><label for="renewal">Contract end month (optional)</label><input id="renewal" name="contract_end_month" type="text" placeholder="MM/YYYY" maxlength="7" pattern="(0[1-9]|1[0-2])/[0-9]{4}" title="Enter the month and year as MM/YYYY"></div>
+          <div><label for="business">Business name</label><input id="business" name="business_name" autocomplete="organization" maxlength="150" required></div>
           <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
           <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
-          <div class="full"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
-          <div class="full"><label for="message">Business name, renewal date or other details (optional)</label><textarea id="message" name="message" maxlength="1500" aria-describedby="add-on-note"></textarea><p class="note" id="add-on-note">If you’d like to add your home to your commercial agreement, mention it here.</p></div>
+          <div><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+          <div class="full"><label for="message">Other details (optional)</label><textarea id="message" name="message" maxlength="1500" aria-describedby="add-on-note"></textarea><p class="note" id="add-on-note">If you’d like to add your home to your commercial agreement, mention it here.</p></div>
+          <fieldset class="full quote-estimate" id="quote-estimate" hidden disabled>
+            <legend>Estimate from the calculator</legend>
+            <div class="fields">
+              <div class="full"><label for="quote-usage">Monthly usage (kWh)</label><input id="quote-usage" name="usage" type="number" inputmode="decimal" required min="0.01" max="1000000000" step="any"></div>
+              <div><label for="quote-current">Current rate (¢/kWh)</label><input id="quote-current" name="current_rate" type="number" inputmode="decimal" required min="0" max="1000" step="any"></div>
+              <div><label for="quote-proposed">Proposed rate (¢/kWh)</label><input id="quote-proposed" name="proposed_rate" type="number" inputmode="decimal" required min="0" max="1000" step="any"></div>
+            </div>
+            <p class="output" role="status"><strong id="quote-savings"></strong></p>
+          </fieldset>
           <label class="consent full"><input type="checkbox" name="request_consent" value="yes" required><span>I agree that Integrid Energy may contact me about this request. See our <a href="/privacy-policy">privacy policy</a>.</span></label>
           <div class="full"><button class="button" type="submit">Request my analysis</button></div>
         </div>

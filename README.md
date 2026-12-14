@@ -6,9 +6,9 @@ Static site for commercial electricity brokerage in the Rio Grande Valley. It us
 
 Use extensionless public URLs in links, metadata and the sitemap. Cloudflare Pages serves the corresponding HTML files and redirects legacy `.html` URLs. `_redirects` covers short aliases and `404.html` handles unmatched URLs. Keep the sitemap limited to canonical, indexable pages. Leave the confirmation and error pages crawlable so crawlers can read their noindex tags.
 
-The quote form uses the existing Web3Forms configuration, with a standard HTML POST if JavaScript is unavailable. Visitors can email their bill from the confirmation page. Validate external delivery with a clearly labeled test and confirm it arrives in the Integrid Energy inbox before merging.
+The quote form uses the existing Web3Forms configuration, with a standard HTML POST if JavaScript is unavailable. With JavaScript, the quote form carries over editable calculator values and places the request type, ZIP and any renewal month in the lead email subject. Visitors can email their latest bill from the confirmation page. Validate external delivery with a clearly labeled test and confirm it arrives in the Integrid Energy inbox before merging.
 
-The site pushes `quote_click`, `phone_click`, `email_click`, `bill_email_click` and `generate_lead` events to `window.dataLayer`. The lead event runs only after Web3Forms confirms a JavaScript submission. No contact details enter the data layer. No analytics collector is bundled. Connect an approved existing tag container if reporting is needed.
+The site pushes `quote_click`, `calculator_quote_click`, `phone_click`, `email_click`, `bill_email_click` and `generate_lead` events to `window.dataLayer`. The lead event runs only after Web3Forms confirms a JavaScript submission. The lead event includes a calculator or direct source. The bill email event records clicks. No contact details enter the data layer. No analytics collector is bundled. Connect an approved existing tag container if reporting is needed.
 
 For a local route and deployment preview, use Cloudflare Pages tooling to serve the repository root. The production branch is `main`.
 
