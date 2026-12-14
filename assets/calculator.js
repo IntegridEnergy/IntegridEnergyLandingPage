@@ -18,12 +18,21 @@ function estimateSavings(usage, current, proposed) {
 const calculator = document.querySelector('#savings-calculator');
 if (calculator) {
   const result = document.querySelector('#savings-result');
+  const quoteLink = document.querySelector('#calculator-quote');
+  const quoteUrl = new URL(quoteLink.href);
   const { usage, current_rate, proposed_rate } = calculator.elements;
   const updateEstimate = () => {
     result.textContent = estimateSavings(usage, current_rate, proposed_rate);
+    const destination = new URL(quoteUrl);
+    const fields = [usage, current_rate, proposed_rate];
+    if (fields.every((field) => field.validity.valid)) {
+      for (const field of fields) destination.searchParams.set(field.name, field.value);
+    }
+    quoteLink.href = destination.href;
   };
 
   calculator.addEventListener('input', updateEstimate);
   calculator.addEventListener('submit', () => recordEvent('calculator_quote_click'));
+  quoteLink.addEventListener('click', () => recordEvent('calculator_quote_click'));
   updateEstimate();
 }
