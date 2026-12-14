@@ -8,7 +8,7 @@ if (matchingService) service.value = matchingService.value;
 const renewal = quote.elements.contract_end_month;
 const renewalField = document.querySelector('#renewal-field');
 function updateRenewalField() {
-  const isRenewal = service.value === 'Contract renewal';
+  const isRenewal = ['Contract renewal', 'Commercial bill review', 'Multiple commercial locations'].includes(service.value);
   renewalField.hidden = !isRenewal;
   renewal.disabled = !isRenewal;
 }
