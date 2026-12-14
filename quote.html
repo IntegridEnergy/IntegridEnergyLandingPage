@@ -37,7 +37,7 @@
     <article class="band wrap reading">
 
       <h1>Request a free commercial electricity cost analysis</h1>
-      <p>Tell us about your business and where you need electricity service. We typically follow up within one business day. After submitting, you can email your electricity bill for a more complete comparison.</p>
+      <p>Tell us about your business and where you need electricity service. We typically follow up within one business day. A bill is helpful but not required to get started. After submitting, you can email your bill for a more complete comparison.</p>
       <form class="card" id="quote-form" action="https://api.web3forms.com/submit" method="post">
         <input type="hidden" name="access_key" value="0afdd778-e679-467d-93ad-5be719ac09d1">
         <input type="hidden" name="subject" value="New Integrid Energy cost analysis request">
@@ -50,8 +50,9 @@
             <select id="service" name="service_type" required>
               <option value="">Choose one</option>
               <option data-service="commercial">Commercial bill review</option>
-              <option>Contract renewal</option>
-              <option>New meter or location</option>
+              <option data-service="renewal">Contract renewal</option>
+              <option data-service="new-business">New meter or location</option>
+              <option data-service="multi-location">Multiple commercial locations</option>
               <option data-service="referral">Professional referral inquiry</option>
             </select>
           </div>
@@ -61,7 +62,7 @@
           <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
           <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
           <div><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
-          <div class="full"><label for="message">Other details (optional)</label><textarea id="message" name="message" maxlength="1500" aria-describedby="add-on-note"></textarea><p class="note" id="add-on-note">For new locations, include your anticipated opening date. For multiple locations, mention how many sites need service.</p></div>
+          <div class="full"><label for="message">Other details (optional)</label><textarea id="message" name="message" maxlength="1500" aria-describedby="add-on-note"></textarea><p class="note" id="add-on-note">For new locations, include your anticipated opening date. For multiple locations, mention how many sites need service. Please do not enter account numbers or other sensitive billing information here.</p></div>
           <fieldset class="full quote-estimate" id="quote-estimate" hidden disabled>
             <legend>Estimate from the calculator</legend>
             <div class="fields">
