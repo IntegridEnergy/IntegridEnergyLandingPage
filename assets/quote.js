@@ -2,13 +2,21 @@ const quote = document.querySelector('#quote-form');
 const service = quote.elements.service_type;
 const source = new URLSearchParams(location.search);
 const requestedService = source.get('service');
+const partnerCode = source.get('ref');
+if (partnerCode && /^[A-Za-z0-9_-]{1,64}$/.test(partnerCode)) {
+  quote.elements.referral_partner_id.value = partnerCode;
+}
+for (const name of ['utm_source', 'utm_medium', 'utm_campaign']) {
+  const value = source.get(name);
+  if (value && /^[A-Za-z0-9_. -]{1,80}$/.test(value)) quote.elements[name].value = value;
+}
 const matchingService = [...service.options].find((option) => option.dataset.service === requestedService);
 if (matchingService) service.value = matchingService.value;
 
 const renewal = quote.elements.contract_end_month;
 const renewalField = document.querySelector('#renewal-field');
 function updateRenewalField() {
-  const isRenewal = service.value === 'Contract renewal';
+  const isRenewal = ['Contract renewal', 'Commercial bill review', 'Multiple commercial locations'].includes(service.value);
   renewalField.hidden = !isRenewal;
   renewal.disabled = !isRenewal;
 }

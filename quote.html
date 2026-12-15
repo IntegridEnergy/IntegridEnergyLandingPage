@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="/assets/site.css">
   <script defer src="/assets/events.js"></script>
   <script defer src="/assets/calculator.js?v=2"></script>
-  <script defer src="/assets/quote.js?v=2"></script>
+  <script defer src="/assets/quote.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -28,6 +28,7 @@
       <nav aria-label="Main">
         <a href="/commercial-electricity">Commercial</a>
         <a href="/#calculator">Calculator</a>
+        <a href="/contractor-referral-program">Referral partners</a>
         <a class="button" href="/quote" data-event="quote_click">Free analysis</a>
       </nav>
     </div>
@@ -35,13 +36,17 @@
   <main id="main" tabindex="-1">
     <article class="band wrap reading">
 
-      <h1>Request a free electricity cost analysis</h1>
-      <p>Tell us where you need service. We typically follow up within one business day. After submitting, you can email your electricity bill for a more complete comparison.</p>
+      <h1>Request a free commercial electricity cost analysis</h1>
+      <p>Tell us about your business and where you need electricity service. We typically follow up within one business day. A bill is helpful but not required to get started. After submitting, you can email your bill for a more complete comparison.</p>
       <form class="card" id="quote-form" action="https://api.web3forms.com/submit" method="post">
         <input type="hidden" name="access_key" value="0afdd778-e679-467d-93ad-5be719ac09d1">
         <input type="hidden" name="subject" value="New Integrid Energy cost analysis request">
         <input type="hidden" name="from_name" value="Integrid Energy Website">
         <input type="hidden" name="redirect" value="https://integridenergy.com/thank-you">
+        <input type="hidden" name="referral_partner_id" value="">
+        <input type="hidden" name="utm_source" value="">
+        <input type="hidden" name="utm_medium" value="">
+        <input type="hidden" name="utm_campaign" value="">
         <input hidden type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
         <p>All fields are required unless marked optional.</p>
         <div class="fields">
@@ -49,9 +54,10 @@
             <select id="service" name="service_type" required>
               <option value="">Choose one</option>
               <option data-service="commercial">Commercial bill review</option>
-              <option>Contract renewal</option>
-              <option>New meter or location</option>
-              <option data-service="referral">Contractor referral</option>
+              <option data-service="renewal">Contract renewal</option>
+              <option data-service="new-business">New meter or location</option>
+              <option data-service="multi-location">Multiple commercial locations</option>
+              <option data-service="referral">Professional referral inquiry</option>
             </select>
           </div>
           <div><label for="zip">Service ZIP code</label><input id="zip" name="service_zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required></div>
@@ -60,7 +66,7 @@
           <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
           <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
           <div><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
-          <div class="full"><label for="message">Other details (optional)</label><textarea id="message" name="message" maxlength="1500" aria-describedby="add-on-note"></textarea><p class="note" id="add-on-note">If you’d like to add your home to your commercial agreement, mention it here.</p></div>
+          <div class="full"><label for="message">Other details (optional)</label><textarea id="message" name="message" maxlength="1500" aria-describedby="add-on-note"></textarea><p class="note" id="add-on-note">For new locations, include your anticipated opening date. For multiple locations, mention how many sites need service. Please do not enter account numbers or other sensitive billing information here.</p></div>
           <fieldset class="full quote-estimate" id="quote-estimate" hidden disabled>
             <legend>Estimate from the calculator</legend>
             <div class="fields">
@@ -75,6 +81,7 @@
         </div>
         <p id="form-status" role="status"></p>
       </form>
+      <p class="output">Are you a contractor, real estate professional or other referral partner? <a href="/contractor-referral-program">Visit our partnership page.</a></p>
       <p class="output">Prefer to talk? Call <a href="tel:+19568845953" data-event="phone_click">(956) 884-5953</a>.</p>
     </article>
   </main>
